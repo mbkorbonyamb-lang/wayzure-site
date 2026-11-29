@@ -2,6 +2,7 @@
 // Données fournies par Moussa le 2026-11-29, à ne pas modifier sans son accord : prix, liens, périmètre v1.0.
 // Le lien de l'édition FR n'existe pas encore : laisser `url: null` (bouton désactivé) jusqu'à ce que Moussa le donne.
 // Les noms des 9 onglets et des 6 modèles n'ont pas été fournis : les ajouter dans SHEETS / TEMPLATES quand ils le seront.
+import Image from "next/image";
 import { Check, Page, PageHero, SectionTitle } from "@/components/chrome";
 import { JsonLd, breadcrumb } from "@/components/json-ld";
 import { type Locale } from "@/lib/i18n";
@@ -26,6 +27,7 @@ const TX = {
     h1: "Les documents de base de votre entreprise, prêts à remplir.",
     intro: "WayKit est un kit de démarrage conçu par Wayzure pour les créateurs d'entreprise, les indépendants et les petites entreprises : un classeur Excel pour organiser vos chiffres, votre planification et votre suivi au quotidien, et des modèles Word pour vos documents courants. Vous le téléchargez, vous l'adaptez, vous l'utilisez.",
     rule: "1 achat = 1 édition",
+    imgAlt: "Illustration de WayKit : un classeur Excel et des modèles de documents.",
     ruleText: "Chaque édition s'achète séparément. La version 1.0 ne comprend pas de pack bilingue français et anglais, ni de tarif ajusté selon le pays.",
     buyEyebrow: "Choisir son édition",
     buyTitle: "Deux éditions, une seule langue chacune.",
@@ -54,6 +56,7 @@ const TX = {
     h1: "Your company's core documents, ready to fill in.",
     intro: "WayKit is a starter kit designed by Wayzure for founders, freelancers and small businesses: an Excel workbook to organise your numbers, planning and day-to-day tracking, and Word templates for your everyday documents. Download it, adapt it, use it.",
     rule: "1 purchase = 1 edition",
+    imgAlt: "WayKit illustration: an Excel workbook and document templates.",
     ruleText: "Each edition is sold separately. Version 1.0 has no bilingual French and English bundle and no country-based pricing.",
     buyEyebrow: "Choose your edition",
     buyTitle: "Two editions, one language each.",
@@ -81,29 +84,20 @@ const TX = {
 
 export const waykitMeta = (locale: Locale) => meta("/waykit", PAGE_SEO[locale].waykit.title, PAGE_SEO[locale].waykit.desc, locale);
 
-function FileTile({ ext, color, label }: { ext: string; color: string; label: string }) {
-  return (
-    <div className="flex items-center gap-3 rounded-2xl border border-line bg-bg p-4 shadow-sm">
-      <span className="grid size-12 shrink-0 place-items-center rounded-xl text-xs font-bold uppercase text-white" style={{ background: color }}>{ext}</span>
-      <span className="text-sm font-medium leading-snug">{label}</span>
-    </div>
-  );
-}
-
 export function WayKit({ locale = "fr" }: { locale?: Locale }) {
   const T = TX[locale];
   return (
     <Page locale={locale} path="/waykit">
       <JsonLd data={breadcrumb([["WayKit", "/waykit"]], locale)} />
       <PageHero eyebrow={T.eyebrow} title={T.h1} aside={
-        <div className="relative rounded-[2rem] border border-line bg-bg/80 p-6 shadow-xl shadow-black/5 backdrop-blur sm:p-8">
-          <p className="font-display text-2xl font-semibold">WayKit <span className="text-accent">v1.0</span></p>
-          <p className="mt-1 text-sm text-muted">Business Starter Kit · Wayzure</p>
-          <div className="mt-6 grid gap-3">
-            <FileTile ext="xlsx" color="#1D6F42" label={T.xlsx} />
-            <FileTile ext="docx" color="#185ABD" label={T.docx} />
+        <div className="relative">
+          <div className="relative aspect-[1376/768] overflow-hidden rounded-[2rem] border border-line shadow-xl shadow-black/10">
+            <Image src="/produits/waykit.webp" alt={T.imgAlt} fill priority sizes="(min-width: 1024px) 560px, 100vw" className="object-cover" />
           </div>
-          <p className="mt-6 inline-flex rounded-full bg-sky px-3.5 py-1.5 text-sm font-medium text-accent">{T.rule} · {WAYKIT.price}</p>
+          <div className="absolute -bottom-5 left-5 rounded-2xl border border-line bg-bg px-4 py-3 shadow-lg shadow-black/10">
+            <p className="font-display text-lg font-semibold">WayKit <span className="text-accent">v1.0</span></p>
+            <p className="text-xs text-muted">{T.rule} · {WAYKIT.price}</p>
+          </div>
         </div>
       }>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-fg-2">{T.intro}</p>
