@@ -8,7 +8,7 @@ type Seo = { title: string; desc: string };
 
 type PageSeo = {
   home: Seo; expertises: Seo; sectors: Seo; solutions: Seo; about: Seo; values: Seo;
-  news: Seo; careers: Seo; contact: Seo; references: Seo; caseAfl: Seo;
+  news: Seo; careers: Seo; contact: Seo; references: Seo; caseAfl: Seo; waykit: Seo;
   expertise: Record<string, Seo>;
   solution: Record<string, Seo>;
   newsCategory: Record<string, string>;
@@ -51,6 +51,10 @@ export const PAGE_SEO: Record<Locale, PageSeo> = {
     references: {
       title: "Références : administrations, groupes et entreprises",
       desc: "Direction générale du Fonds de l'hydraulique, Tastout Group, Africa Fight League, ASKALIA, Modpresco, JAARAY : les projets numériques et de conseil menés par Wayzure en Guinée, en France et au-delà.",
+    },
+    waykit: {
+      title: "WayKit : kit de démarrage d'entreprise Excel et Word",
+      desc: "WayKit v1.0 par Wayzure : un classeur Excel de 9 onglets et 6 modèles Word modifiables pour lancer et organiser votre entreprise. 19 € par édition, en français ou en anglais.",
     },
     caseAfl: {
       title: "AFL : d'une ambition sportive à une réalité institutionnelle",
@@ -143,6 +147,10 @@ export const PAGE_SEO: Record<Locale, PageSeo> = {
     references: {
       title: "References: public bodies, groups and companies",
       desc: "Guinea's Hydraulic Fund directorate, Tastout Group, Africa Fight League, ASKALIA, Modpresco, JAARAY: digital and consulting projects delivered by Wayzure in Guinea, France and beyond.",
+    },
+    waykit: {
+      title: "WayKit: Excel and Word business starter kit",
+      desc: "WayKit v1.0 by Wayzure: a 9-tab Excel workbook and 6 editable Word templates to launch and organise your business. €19 per edition, in French or English.",
     },
     caseAfl: {
       title: "AFL: from sporting ambition to institutional reality",

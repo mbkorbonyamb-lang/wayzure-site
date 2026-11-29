@@ -131,6 +131,13 @@ export function Solutions({ locale = "fr" }: { locale?: Locale }) {
           </article>
         ))}
         <p className="text-sm text-muted">{T.note}</p>
+        <Link href={href(locale, "/waykit")} data-reveal className="group mb-20 mt-10 flex flex-col gap-4 rounded-3xl border border-line bg-surface p-7 transition-colors hover:border-accent sm:flex-row sm:items-center sm:justify-between">
+          <span>
+            <span className="block text-sm font-medium text-accent">WayKit · Business Starter Kit v1.0</span>
+            <span className="mt-1 block font-display text-xl font-semibold">{locale === "en" ? "Starting a business? Our Excel and Word starter kit, sold online." : "Vous lancez votre entreprise ? Notre kit Excel et Word, vendu en ligne."}</span>
+          </span>
+          <span className="inline-flex shrink-0 items-center gap-2 text-sm font-medium text-accent">{locale === "en" ? "Discover WayKit" : "Découvrir WayKit"} <Arrow /></span>
+        </Link>
       </section>
 
       <section id="sur-mesure" aria-labelledby="sur-mesure-t" className="scroll-mt-16 px-4 pb-20 sm:px-6 lg:px-8">
