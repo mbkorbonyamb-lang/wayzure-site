@@ -169,6 +169,7 @@ function Footer({ locale }: { locale: Locale }) {
           <p className="text-sm font-semibold text-white">{u.solutions}</p>
           <ul className="mt-4 space-y-2.5 text-sm text-on-deep-2">
             {SOLUTIONS.map(s => <li key={s.slug}><Link href={h(`/solutions/${s.slug}`)} className="hover:text-white">{s.name}</Link></li>)}
+            <li><Link href={h("/waykit")} className="hover:text-white">WayKit</Link></li>
           </ul>
           <p className="mt-7 text-sm font-semibold text-white">Wayzure</p>
           <ul className="mt-4 space-y-2.5 text-sm text-on-deep-2">

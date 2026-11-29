@@ -26,7 +26,7 @@ export function buildSearchIndex(locale: Locale): SearchEntry[] {
 
   const pages: [keyof typeof S, string][] = [
     ["home", "/"], ["expertises", "/expertises"], ["sectors", "/secteurs-dactivite"], ["solutions", "/solutions"],
-    ["references", "/references"], ["about", "/a-propos"], ["values", "/nos-valeurs"], ["news", "/actualites"],
+    ["references", "/references"], ["waykit", "/waykit"], ["about", "/a-propos"], ["values", "/nos-valeurs"], ["news", "/actualites"],
     ["careers", "/carrieres"], ["contact", "/contact"],
   ];
   for (const [key, path] of pages) {
