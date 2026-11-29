@@ -1,6 +1,6 @@
 // Page WayKit : kit de démarrage d'entreprise édité par Wayzure et vendu en ligne (Gumroad).
 // Données fournies par Moussa le 2026-11-29, à ne pas modifier sans son accord : prix, liens, périmètre v1.0.
-// Le lien de l'édition FR n'existe pas encore : laisser `url: null` (bouton désactivé) jusqu'à ce que Moussa le donne.
+// Un lien `url: null` affiche un bouton désactivé (« bientôt disponible »).
 // Les noms des 9 onglets et des 6 modèles n'ont pas été fournis : les ajouter dans SHEETS / TEMPLATES quand ils le seront.
 import Image from "next/image";
 import { Check, Page, PageHero, SectionTitle } from "@/components/chrome";
@@ -13,7 +13,7 @@ export const WAYKIT = {
   support: "support@wayzure.com",
   price: "19 €",
   editions: [
-    { id: "fr", flag: "FR", url: null as string | null, zip: "WayKit_Business_Starter_Kit_FR.zip" },
+    { id: "fr", flag: "FR", url: "https://waykitbywayzure.gumroad.com/l/fqqeyx" as string | null, zip: "WayKit_Business_Starter_Kit_FR.zip" },
     { id: "en", flag: "EN", url: "https://waykitbywayzure.gumroad.com/l/owowqx" as string | null, zip: "WayKit_Business_Starter_Kit_EN.zip" },
   ],
 };
