@@ -72,6 +72,8 @@ export function Shell({ locale, children }: { locale: Locale; children: React.Re
       <body className="font-sans antialiased">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: orgLd(locale) }} />
         {children}
+        {/* Bulle de chat du support (WayPulse, service de Wayzure) : réponses dans le chat, tickets suivis dans WayPulse. */}
+        <script src="https://waypulse.wayzure.com/chat.js" data-brand="wayzure" data-color="#0a84c6" data-label={locale === "en" ? "A question?" : "Une question ?"} async />
       </body>
     </html>
   );

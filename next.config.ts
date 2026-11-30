@@ -59,13 +59,13 @@ const OLD: Record<string, string> = {
 
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline'",
+  "script-src 'self' 'unsafe-inline' https://waypulse.wayzure.com",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob:",
   "media-src 'self'",
   "font-src 'self'",
   "connect-src 'self'",
-  "frame-src 'none'",
+  "frame-src https://waypulse.wayzure.com",
   "worker-src 'self'",
   "manifest-src 'self'",
   "frame-ancestors 'none'",
