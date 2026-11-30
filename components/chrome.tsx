@@ -185,6 +185,7 @@ function Footer({ locale }: { locale: Locale }) {
         <div className="text-sm text-on-deep-2">
           <p className="font-semibold text-white">{u.reach}</p>
           <p className="mt-4"><a href={`mailto:${COMPANY.email}`} className="text-white hover:text-[#7cc4ec]">{COMPANY.email}</a></p>
+          <p className="mt-2"><a href="https://waypulse.wayzure.com/aide/wayzure" className="text-white/80 hover:text-[#7cc4ec]">{locale === "en" ? "Track my requests" : "Suivre mes demandes"}</a></p>
           <p className="mt-4 text-xs uppercase tracking-wider text-on-deep-2/80">{u.france}</p>
           <p className="mt-1">{COMPANY.address}</p>
           {COMPANY.phone && <p className="mt-1"><a href={tel(COMPANY.phone)} className="hover:text-white">{COMPANY.phone}</a></p>}
