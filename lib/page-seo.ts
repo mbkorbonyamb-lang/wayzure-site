@@ -88,8 +88,8 @@ export const PAGE_SEO: Record<Locale, PageSeo> = {
     },
     solution: {
       waypulse: {
-        title: "WayPulse : logiciel de prospection commerciale B2B",
-        desc: "WayPulse aide vos équipes commerciales à détecter les signaux d'achat, trouver les bons décideurs avec des contacts vérifiés et suivre chaque opportunité jusqu'à la signature.",
+        title: "WayPulse : prospection et développement commercial B2B",
+        desc: "WayPulse trouve les entreprises qui ont une raison d'acheter et les bons interlocuteurs, prépare des approches personnalisées et suit chaque client du contrat au renouvellement.",
       },
       waypilot: {
         title: "WayPilot : audit de catalogue WooCommerce et Shopify",
@@ -184,8 +184,8 @@ export const PAGE_SEO: Record<Locale, PageSeo> = {
     },
     solution: {
       waypulse: {
-        title: "WayPulse: B2B sales prospecting software",
-        desc: "WayPulse helps your sales teams detect buying signals, reach the right decision-makers with verified contacts and follow every opportunity through to signature.",
+        title: "WayPulse: B2B prospecting and business development",
+        desc: "WayPulse finds companies with a reason to buy and the right people, prepares personalised outreach and follows every customer from signed contract to renewal.",
       },
       waypilot: {
         title: "WayPilot: WooCommerce and Shopify catalogue audit",

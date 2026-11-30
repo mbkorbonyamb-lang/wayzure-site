@@ -194,22 +194,22 @@ export const SOLUTIONS_EN: Solution[] = [
   {
     slug: "waypulse",
     name: "WayPulse",
-    category: "Intelligent sales prospecting",
+    category: "B2B business development",
     tagline: "From buying signal to loyal customer.",
     summary:
       "WayPulse finds the companies that have a real reason to buy, identifies the right people, prepares an approach that you approve, and follows the relationship through to signature and beyond.",
     problem:
-      "Prospecting takes time and yields little when you write at random. The right moment to reach out does exist, but it is scattered across legal notices, public tenders and company websites.",
+      "Prospecting takes time and yields little when you write at random. The right moment to reach out does exist, but it is scattered across company websites, job ads, the press, legal notices and public tenders.",
     features: [
-      { t: "Search", d: "Companies in your target market from the official French business register, and the people to talk to. Contact details taken from websites, never guessed." },
-      { t: "Detect", d: "Every morning, the companies that have just moved: BODACC notices, BOAMP tenders, hiring, slow websites. Every signal is dated and sourced." },
-      { t: "Approve", d: "A draft approach that cites what was observed. Nothing goes out without your approval." },
-      { t: "Close and grow", d: "Replies sorted, opportunities tracked, quotes accepted online, the relationship followed after signature." },
+      { t: "Find", d: "Enter your website address: WayPulse understands your offer and searches every country for companies with a dated, sourced reason to buy, along with the person to contact." },
+      { t: "Reach out", d: "A short message that cites the observed fact, sent from your own mailboxes. You approve it, or it goes out on its own under your rules, with time to edit or cancel it." },
+      { t: "Close", d: "Replies sorted, Cal.com meetings, proposals shared by link with open tracking, quotes with the right VAT for the client's country, contracts signed online, then payment." },
+      { t: "Retain and serve", d: "Customers followed after signature, renewals and due dates, phone alerts. Optional: customer service tickets, chat with an assistant and a customer portal." },
     ],
     audience: "Business owners and B2B sales teams.",
-    market: "France",
+    market: "Europe and North America",
     url: "https://waypulse.wayzure.com",
-    seo: "WayPulse, B2B sales prospecting software: buying signal detection, verified contacts, approved outreach, follow-up through to signature.",
+    seo: "WayPulse, B2B business development software: sourced buying signals, the right contacts, personalised outreach, contracts signed online and customer follow-up.",
   },
   {
     slug: "waypilot",

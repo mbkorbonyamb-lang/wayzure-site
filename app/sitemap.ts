@@ -39,7 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const url = (locale: "fr" | "en", path: string) => `${SITE_URL}${href(locale, path || "/").replace(/^\/$/, "")}`;
   return pages.flatMap(([path, priority]) => {
     const common = {
-      priority, changeFrequency: "monthly" as const, lastModified: new Date("2026-11-19"),
+      priority, changeFrequency: "monthly" as const, lastModified: new Date("2026-11-30"),
       ...(images[path]?.length ? { images: images[path].map(src => `${SITE_URL}${src}`) } : {}),
     };
     if (frOnly.has(path)) return [{ url: url("fr", path), ...common }];
