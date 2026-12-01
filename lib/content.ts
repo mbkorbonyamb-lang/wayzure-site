@@ -230,22 +230,22 @@ export const SOLUTIONS: Solution[] = [
   {
     slug: "waypulse",
     name: "WayPulse",
-    category: "Prospection commerciale intelligente",
+    category: "Développement commercial B2B",
     tagline: "Du signal d'achat au client fidèle.",
     summary:
       "WayPulse repère les entreprises qui ont une raison réelle d'acheter, trouve les bons interlocuteurs, prépare l'approche que vous validez et suit la relation jusqu'à la signature, puis dans la durée.",
     problem:
-      "Prospecter prend du temps et donne peu quand on écrit au hasard. Le bon moment pour se présenter existe, mais il est dispersé dans les annonces légales, les marchés publics et les sites des entreprises.",
+      "Prospecter prend du temps et donne peu quand on écrit au hasard. Le bon moment pour se présenter existe, mais il est dispersé dans les sites des entreprises, les annonces d'emploi, la presse, les annonces légales et les marchés publics.",
     features: [
-      { t: "Rechercher", d: "Les entreprises de votre cible dans l'annuaire officiel, et les personnes à qui parler. Coordonnées reprises des sites, jamais devinées." },
-      { t: "Détecter", d: "Chaque matin, les entreprises qui viennent de bouger : annonces BODACC, marchés BOAMP, recrutements, site lent. Chaque signal est daté et sourcé." },
-      { t: "Valider", d: "Un brouillon d'approche qui cite ce qui a été constaté. Rien ne part sans votre accord." },
-      { t: "Conclure et développer", d: "Réponses classées, opportunités suivies, devis accepté en ligne, relation suivie après la signature." },
+      { t: "Trouver", d: "Vous entrez l'adresse de votre site : WayPulse comprend votre offre et cherche, dans tous les pays, les entreprises qui ont une raison datée et sourcée d'acheter, avec la personne à qui écrire." },
+      { t: "Approcher", d: "Un message court qui cite le fait constaté, envoyé depuis vos boîtes. Vous le validez, ou il part seul selon vos règles, avec un délai pour le corriger ou l'annuler." },
+      { t: "Conclure", d: "Réponses classées, rendez vous Cal.com, proposition par lien dont l'ouverture est suivie, devis avec la TVA du pays du client, contrat signé en ligne puis paiement." },
+      { t: "Fidéliser et servir", d: "Clients suivis après la signature, échéances et renouvellements, alertes sur téléphone. En option : tickets de service client, chat avec assistant et espace client." },
     ],
     audience: "Dirigeants et équipes commerciales B2B.",
-    market: "France",
+    market: "Europe et Amérique du Nord",
     url: "https://waypulse.wayzure.com",
-    seo: "WayPulse, logiciel de prospection commerciale B2B : détection de signaux d'achat, contacts vérifiés, approche validée, suivi jusqu'à la signature.",
+    seo: "WayPulse, logiciel de développement commercial B2B : signaux d'achat sourcés, bons interlocuteurs, approche personnalisée, contrat signé en ligne et suivi des clients.",
   },
   {
     slug: "waypilot",
